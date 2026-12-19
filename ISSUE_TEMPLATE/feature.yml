@@ -1,0 +1,31 @@
+name: Feature
+description: Something xenon should do
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want xenon to do
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What you are trying to do that you cannot do today.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platforms
+      multiple: true
+      options:
+        - Android phone
+        - Android TV
+        - Wear OS
+        - iPhone
+        - Apple Watch
+        - Mac
+        - Windows
+        - Linux
