@@ -1,0 +1,47 @@
+name: Bug
+description: Something does not work
+labels: ["type:bug", "status:needs-info"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android phone
+        - Android TV
+        - Wear OS
+        - iPhone
+        - Apple Watch
+        - Mac
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: xenon version
+      description: The version shown in the app or the release you installed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste the relevant lines. Remove keys and tokens first.
+      render: shell
