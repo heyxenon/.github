@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="300" alt="xenon">
+  <img src="header-light.svg" width="720" alt="xenon: one assistant across your phone, watch, TV and computers">
 </picture>
 
 **Ask any of your devices to do something on any other.**
@@ -11,7 +11,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="platforms-dark.svg">
-  <img src="platforms-light.svg" width="640" alt="Android, Fire TV, Wear OS, Windows, Mac, Linux, iPhone, Apple Watch">
+  <img src="platforms-light.svg" width="760" alt="Android, Fire TV, Wear OS, Windows, Mac, Linux, iPhone, Apple Watch">
 </picture>
 
 xenon opens apps, taps, types and reads the screen on your phone, computer, TV and watch.<br>
