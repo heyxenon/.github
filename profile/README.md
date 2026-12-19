@@ -14,9 +14,9 @@
   <img src="platforms-light.svg" width="640" alt="Android, Fire TV, Wear OS, Windows, Mac, Linux, iPhone, Apple Watch">
 </picture>
 
-</div>
-
-xenon opens apps, taps, types and reads the screen on your phone, computer, TV and watch. Every device you own joins one private network, and from any of them you can ask xenon to act on any other. Use an API key, a subscription you already have, or a model on your own device.
+xenon opens apps, taps, types and reads the screen on your phone, computer, TV and watch.<br>
+Every device you own joins one private network, and from any of them you can ask xenon to act on any other.<br>
+Use an API key, a subscription you already have, or a model on your own device.
 
 | Repository | What it is |
 |---|---|
@@ -27,3 +27,5 @@ xenon opens apps, taps, types and reads the screen on your phone, computer, TV a
 | [xenon-desktop](https://github.com/heyxenon/xenon-desktop) | Windows and Linux |
 
 Free software under the AGPL-3.0. Pull requests are welcome: see [CONTRIBUTING.md](https://github.com/heyxenon/heyxenon/blob/main/CONTRIBUTING.md).
+
+</div>
