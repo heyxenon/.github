@@ -1,6 +1,6 @@
 name: Bug
 description: Something does not work
-labels: ["type:bug", "status:needs-info"]
+labels: ["bug", "needs info"]
 body:
   - type: dropdown
     id: platform

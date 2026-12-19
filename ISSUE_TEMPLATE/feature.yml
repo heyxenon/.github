@@ -1,6 +1,6 @@
 name: Feature
 description: Something xenon should do
-labels: ["type:feature"]
+labels: ["enhancement"]
 body:
   - type: textarea
     id: want
