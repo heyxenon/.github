@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="760" alt="xenon">
+  <img src="header-light.svg" width="300" alt="xenon">
 </picture>
 
 **Ask any of your devices to do something on any other.**
