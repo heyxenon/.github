@@ -21,10 +21,11 @@ body:
       label: Platforms
       multiple: true
       options:
-        - Android phone
-        - Android TV
+        - Android phone or tablet
+        - Android TV or Google TV
+        - Fire TV
         - Wear OS
-        - iPhone
+        - iPhone or iPad
         - Apple Watch
         - Mac
         - Windows
